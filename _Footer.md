@@ -1,0 +1,1 @@
+Przydatne materialy dla statystyk: https://www.otomoto.pl/isr/otomoto_raport2018.pdf
